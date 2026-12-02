@@ -1,8 +1,8 @@
 # HCL Training – SQL Assessment 3
 
-Student name: [Enter your name]
-Student ID: [Enter your ID]
-Database: MySQL 8.0 (confirm exact version with SELECT VERSION();)
+Student name: Tripuram Vignesh Reddy
+Student ID:2300040345
+Database: MySQL 8.0
 
 Folder name follows the instructor's SQL-Assessment-2 submission instruction.
 
